@@ -1,0 +1,26 @@
+<div class="layout">
+  <div style="
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    padding: 0 40px;
+    box-sizing: border-box;
+  ">
+    <div class="title title--xxlarge text--center">
+      {{ trmnl.plugin_settings.custom_fields_values.message }}
+    </div>
+  </div>
+</div>
+
+<div class="title_bar">
+  <span style="font-size: 30px;">🗣️</span>
+  <span class="title">Yes, No, Maybe So, From Jooooooe</span>
+</div>
+
+{% if trmnl.plugin_settings.custom_fields_values.message == "_skip_" %}
+  <script>
+    window.TRMNL_SKIP_DISPLAY = true;
+  </script>
+{% endif %}
