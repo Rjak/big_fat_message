@@ -1,0 +1,15 @@
+- keyname: message
+  field_type: string
+  name: Big Fat Message
+  description: Message to display.
+  placeholder: message ("_skip_" to skip)
+  maxlength: 50
+  help_text: Maxmum 50 characters.
+- keyname: doesnt_matter
+  name: About Big Fat Message
+  category: personal
+  field_type: author_bio
+  description: Displays a message in a big font, or skips in your playlist if the message is "_skip_".
+  github_url: https://github.com/Rjak/big_fat_message
+  learn_more_url: https://github.com/Rjak/big_fat_message
+  email_address: naebother.thermos297@passinbox.com

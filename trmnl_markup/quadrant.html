@@ -1,14 +1,7 @@
-<div class="layout">
-  <div style="
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 100%;
-    padding: 0 40px;
-    box-sizing: border-box;
-  ">
-    <div class="title title--xxlarge text--center">
+<div class="layout flex flex--col items--center justify--center text--center">
+  <div class="w--full px--4">
+    <!-- Retaining ONLY the dynamic clamp logic, letting the framework handle everything else -->
+    <div class="title" style="font-size: clamp(20px, 9cqw, 90px); line-height: 1.1; word-wrap: break-word;">
       {{ trmnl.plugin_settings.custom_fields_values.message }}
     </div>
   </div>
@@ -16,11 +9,12 @@
 
 <div class="title_bar">
   <span style="font-size: 30px;">🗣️</span>
-  <span class="title">Yes, No, Maybe So, From Jooooooe</span>
+  <span class="title">Big Fat Message</span>
 </div>
 
 {% if trmnl.plugin_settings.custom_fields_values.message == "_skip_" %}
   <script>
     window.TRMNL_SKIP_DISPLAY = true;
+    window.TRMNL_SKIP_SCREEN_GENERATION = true;
   </script>
 {% endif %}
