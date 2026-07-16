@@ -9,7 +9,7 @@
   name: About Big Fat Message
   category: personal
   field_type: author_bio
-  description: Displays a message in a big font, or skips in your playlist if the message is "_skip_".
+  description: Want a big message at home for someone not checking their phone? A reminder? BFM displays a message in a big font, or skips in your playlist if the message is "_skip_".
   github_url: https://github.com/Rjak/big_fat_message
   learn_more_url: https://github.com/Rjak/big_fat_message
   email_address: naebother.thermos297@passinbox.com
